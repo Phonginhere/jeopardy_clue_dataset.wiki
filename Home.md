@@ -11,4 +11,4 @@ Resource that needed:
 
 
 AI tools research
-* [Mastering Jeopardy!: A Guide to Memorizing Clues and Answers](https://github.com/Phonginhere/jeopardy_clue_dataset/wiki/Mastering-Jeopardy!:-A-Guide-to-Memorizing-Clues-and-Answers-@-Ask-Gemini-with-Deep-Research)
+* [Mastering Jeopardy!: A Guide to Memorizing Clues and Answers @Ask Gemini Deep Research](https://github.com/Phonginhere/jeopardy_clue_dataset/wiki/Mastering-Jeopardy!:-A-Guide-to-Memorizing-Clues-and-Answers-@-Ask-Gemini-with-Deep-Research)
